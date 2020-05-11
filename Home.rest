@@ -1,0 +1,63 @@
+Tema: Uso del método toString en lenguaje Java.
+
+El método toString nos permite mostrar la información completa de un objeto, es decir, el valor de sus atributos. Este método también se hereda de java.lang.Object, por lo que se debe sobrescribir este método. Es utilizado por el sistema cuando se concatena un objeto con un string, por defecto retorna un string con el nombre de la clase y la dirección de memoria que ocupa el objeto. Por ejemplo, suponiendo que tuviéramos una clase así:
+
+class Numero {
+	int num;
+	public Numero(int num){
+		this.num=num;
+	}
+	public int establecerNumero(){
+		return num;
+	}
+	public void obtenerNumero(){
+		this.num=num;
+	}
+}
+
+Y suponiendo que se desee imprimir el objeto de la siguiente manera:
+
+public static void main(String[] args){
+	Numero num=new Numero (2);
+	System.out.println(num);
+}
+
+Esto devolvería:
+
+javatostring.Numero@308f5944
+
+Lo cual no representa en absoluto el “estado” del objeto, es decir su contenido. Lo que se busca es obtener una representación textual del objeto, y para eso se debe sobreescribir en la clase el método toString() el cuál es heredado desde la clase Object.
+
+class Numero {
+	int num;
+	public Numero(int num){
+		this.num=num;
+	}
+	public int establecerNumero(){
+		return num;
+	}
+	public void obtenerNumero(){
+		this.num=num;
+	}
+
+	Public String toString(){
+		return “Numero[“ +num+ ”]”;
+	}
+}
+
+Con lo cual se obtiene algo así:
+
+Numero[2]
+
+En conclusión, sobreescribir el método toString() es una buena práctica y sobre todo tiene buenos beneficios a la hora de depurar.
+
+Referencias
+Francisco Gutiérrez, F. D. ( 2007). Programación Orientada a Objetos con Java. Paraninfo.
+G., L. (25 de junio de 2013). Java – Método toString(). Obtenido de https://leonardogtzr.wordpress.com/2013/06/25/java-metodo-tostring/
+M. Aldea, M. G. (s.f.). Métodos de Programación. Obtenido de https://www.ctr.unican.es/asignaturas/met_prog/apuntes/04-herencia_3en1.pdf
+
+-Pablo J. Saraguro S.
+
+
+
+
