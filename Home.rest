@@ -53,7 +53,9 @@ En conclusión, sobreescribir el método toString() es una buena práctica y sob
 
 Referencias
 Francisco Gutiérrez, F. D. ( 2007). Programación Orientada a Objetos con Java. Paraninfo.
+
 G., L. (25 de junio de 2013). Java – Método toString(). Obtenido de https://leonardogtzr.wordpress.com/2013/06/25/java-metodo-tostring/
+
 M. Aldea, M. G. (s.f.). Métodos de Programación. Obtenido de https://www.ctr.unican.es/asignaturas/met_prog/apuntes/04-herencia_3en1.pdf
 
 -Pablo J. Saraguro S.
